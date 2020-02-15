@@ -2,8 +2,12 @@
 
 A WPF Library with 2 main functionalities:
 
-1. WPF Window Data Entry
-1. WPF Custom Control
+## 1. WPF Window Data Entry
+Controls verifying user input and reporting automatically to host window if all required information is entered.
+For the Detail documentation click here.
+
+## 2. WPF Custom Control
+under construction
 
 # Strucutre WpfWindowsLib
 
