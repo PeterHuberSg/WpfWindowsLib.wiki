@@ -9,6 +9,8 @@ In most programs there are some windows where the user has to enter some data. O
 My WpfWindowsLib provides this functionality and this article describes its functionality and how to use it.
 
 # User experience
-![](/images/logo.png)
+
+![](https://github.com/PeterHuberSg/WpfWindowsLib/blob/master/CheckedControlSample.png)
+
 
 
