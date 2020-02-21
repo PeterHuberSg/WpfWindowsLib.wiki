@@ -12,17 +12,17 @@ For the Detail documentation click [here](WPF-Window-Data-Entry).
 ## 2. WPF Custom Control
 under construction
 
-# Strucutre WpfWindowsLib
+# Structure WpfWindowsLib Solution
 
 ## Libraries with code for other projects
 * WpfWindowsLib
-* WpfWindowsToolkitLib, contains CheckedAutoCompleteBox and a dependency from DotNetProjects.Input.Toolkit 
+
 
 ## Libraries used for the development of WpfWindowsLib
 * Samples, WPF Core application showing all WpfWindowsLib Controls
 * WpfWindowsLibTest, with WpfWindowsLib tests
 
 # Project Status
-Finalising WPF Window Data Entry
+Completed WPF Window Data Entry
 
 
